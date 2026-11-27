@@ -14,7 +14,7 @@ if [[ -z "${ENGINE}" ]]; then
   fi
 fi
 
-trap "${ENGINE} compose -f docker-compose.test.yml down -v;" EXIT;
+trap "${ENGINE} compose -f docker-compose.yml down -v;" EXIT;
 
 ${ENGINE} compose -f docker-compose.yml --profile=infra up -d;
 
